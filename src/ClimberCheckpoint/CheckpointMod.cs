@@ -6,7 +6,7 @@ using Il2CppStarterAssets;
 using MelonLoader;
 using UnityEngine;
 
-[assembly: MelonInfo(typeof(ClimberCheckpoint.CheckpointMod), "攀爬动物存档点", "1.0.0", "local")]
+[assembly: MelonInfo(typeof(ClimberCheckpoint.CheckpointMod), "攀爬动物存档点", "1.0.1", "local")]
 [assembly: MelonGame(null, null)]
 
 namespace ClimberCheckpoint
@@ -699,19 +699,25 @@ namespace ClimberCheckpoint
                 float s = Mathf.Max(1f, Screen.height / 1080f);
                 GUI.matrix = Matrix4x4.Scale(new Vector3(s, s, 1f));
 
-                float w = 560f;
+                float w = 680f;
                 float rowH = 34f;
                 int n = panelOthers != null ? panelOthers.Count : 0;
                 int rows = Mathf.Max(1, n);
-                float h = 148f + rows * (rowH + 6f);
-                Rect box = new Rect(40f, 40f, w, h);
+                float h = 242f + rows * (rowH + 6f);
+
+                // 面板居中，避开屏幕顶部/角落（比如游戏时间等 HUD）
+                float screenW = Screen.width / s;
+                float screenH = Screen.height / s;
+                float boxX = Mathf.Max(8f, (screenW - w) * 0.5f);
+                float boxY = Mathf.Max(8f, (screenH - h) * 0.5f);
+                Rect box = new Rect(boxX, boxY, w, h);
                 GUI.Box(box, "");
 
                 float x = box.x + 16f;
                 float y = box.y + 10f;
                 bool host = IsHost();
 
-                GUI.Label(new Rect(x, y, w - 32f, 26f), "攀爬动物 · 队友面板（按 F6 关闭）");
+                GUI.Label(new Rect(x, y, w - 32f, 26f), "攀爬动物 · 队友面板（按 F6 或 Esc 关闭）");
                 y += 26f;
                 string slotText = hasSlot ? "已保存 " + FormatPos(slotPos) : "未设置";
                 GUI.Label(new Rect(x, y, w - 32f, 22f), $"身份：{(host ? "房主（可把队友拉过来）" : "成员（拉人仅房主有效）")}    存档点：{slotText}");
@@ -728,21 +734,30 @@ namespace ClimberCheckpoint
                     {
                         var p = panelOthers[i];
                         if (p == null) continue;
-                        GUI.Label(new Rect(x, y + 5f, 180f, 26f), LabelOf(p));
-                        if (GUI.Button(new Rect(x + 190f, y, 140f, rowH - 4f), "拉到我身边"))
+                        GUI.Label(new Rect(x, y + 5f, 220f, 26f), LabelOf(p));
+                        if (GUI.Button(new Rect(x + 224f, y, 150f, rowH - 4f), "拉到我身边"))
                             PullPlayer(p);
-                        if (GUI.Button(new Rect(x + 338f, y, 160f, rowH - 4f), "我传送到TA身边"))
+                        if (GUI.Button(new Rect(x + 382f, y, 180f, rowH - 4f), "我传送到TA身边"))
                             GoToPlayer(p);
                         y += rowH + 6f;
                     }
                 }
 
-                y += 8f;
-                float bw1 = 128f, bw2 = 140f, bw3 = 140f;
+                y += 6f;
+                GUI.Label(new Rect(x, y, w - 32f, 22f), "按键说明：");
+                y += 24f;
+                GUI.Label(new Rect(x, y, w - 32f, 22f), "F4 飞天开/关   F5 保存/覆盖存档点   F6 开/关本面板   Esc 关闭面板");
+                y += 22f;
+                GUI.Label(new Rect(x, y, w - 32f, 22f), "F7 回到存档点   F8 自动回送开关   F9 输出诊断日志");
+                y += 22f;
+                GUI.Label(new Rect(x, y, w - 32f, 22f), "飞天中：WASD 平飞，空格上升，Ctrl / C 下降，Shift 加速");
+                y += 28f;
+
+                float bw1 = 132f, bw2 = 152f, bw3 = 152f, bw4 = 144f;
                 if (GUI.Button(new Rect(x, y, bw1, 30f), flying ? "飞天：开" : "飞天：关")) ToggleFly();
                 if (GUI.Button(new Rect(x + bw1 + 8f, y, bw2, 30f), "保存/覆盖存档点")) SaveSlot();
                 if (GUI.Button(new Rect(x + bw1 + bw2 + 16f, y, bw3, 30f), "回送到存档点")) ReturnToSlot();
-                if (GUI.Button(new Rect(x + bw1 + bw2 + bw3 + 24f, y, 132f, 30f), autoReturn ? "自动回送：开" : "自动回送：关"))
+                if (GUI.Button(new Rect(x + bw1 + bw2 + bw3 + 24f, y, bw4, 30f), autoReturn ? "自动回送：开" : "自动回送：关"))
                 {
                     autoReturn = !autoReturn;
                     SetHint("自动回送：" + (autoReturn ? "开" : "关"));
