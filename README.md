@@ -1,7 +1,7 @@
 # 攀爬动物联机助手（Climber Animals Checkpoint）
 
-> ✅ **推荐直接下载 Releases 里的整合包 `ClimberAnimals_Checkpoint_Package_v1.0.0.zip`**：已内置精简版 MelonLoader，解压到游戏根目录即可，不需要另外安装任何前置。  
-> **Recommended: download the all-in-one package `ClimberAnimals_Checkpoint_Package_v1.0.0.zip` from Releases.** It already includes a slimmed MelonLoader — just extract it to the game root, no separate prerequisite needed.
+> ✅ **推荐直接下载 Releases 里的整合包 `ClimberAnimals_Checkpoint_Package_v1.0.1.zip`**：已内置精简版 MelonLoader，解压到游戏根目录即可，不需要另外安装任何前置。  
+> **Recommended: download the all-in-one package `ClimberAnimals_Checkpoint_Package_v1.0.1.zip` from Releases.** It already includes a slimmed MelonLoader — just extract it to the game root, no separate prerequisite needed.
 
 给《Climber Animals: Together》做的 MelonLoader 插件：**单存档点 + 飞天 + 队友传送面板**。  
 A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode, and a teammate teleport panel**.
@@ -17,7 +17,7 @@ A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode
 
 - **存档点**：F5 把当前位置存为存档点，再按直接覆盖（只有一个槽位）；掉落后自动送回。
 - **飞天**：F4 开关，WASD 相对镜头平飞，空格上升，Ctrl / C 下降，Shift 加速（12 / 30 m/s），可穿墙。
-- **队友面板**：F6 打开 / 关闭，屏幕平时不显示任何东西（直播不会露 UI）。
+- **队友面板**：F6 打开 / 关闭，面板居中显示，不会挡住屏幕顶部的时间；面板内直接列出全部按键说明。屏幕平时不显示任何东西（直播不会露 UI）。
   - **把队友拉到我身边**：仅房主（主机）有效。
   - **我传送到队友身边**：所有人都可用。
   - 面板底部还有：飞天开关、保存 / 覆盖存档点、回传到存档点、自动回送开关。
@@ -35,11 +35,11 @@ A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode
 
 ### 下载与安装（整合包，解压即用）
 
-1. 下载 Release 中的 `ClimberAnimals_Checkpoint_Package_v1.0.0.zip`（已内置精简版 MelonLoader，不需要另外安装前置）。
+1. 下载 Release 中的 `ClimberAnimals_Checkpoint_Package_v1.0.1.zip`（已内置精简版 MelonLoader，不需要另外安装前置）。
 2. 解压到游戏根目录（`Climber Animals Together.exe` 所在文件夹），解压后根目录应能看到 `winhttp.dll`、`MelonLoader` 文件夹和 `Mods` 文件夹（内含 `ClimberCheckpoint.dll`）。
 3. 启动游戏即可。
 
-**仅下载 DLL（高级用法）**：如果你已经自己装好了 MelonLoader 0.7.5（x64），可以只下载 Release 中的 `ClimberCheckpoint_v1.0.0.zip`，把里面的 `ClimberCheckpoint.dll` 放进游戏根目录的 `Mods` 文件夹后重启游戏。整合包用户不需要看这一步。
+**仅下载 DLL（高级用法）**：如果你已经自己装好了 MelonLoader 0.7.5（x64），可以只下载 Release 中的 `ClimberCheckpoint_v1.0.1.zip`，把里面的 `ClimberCheckpoint.dll` 放进游戏根目录的 `Mods` 文件夹后重启游戏。整合包用户不需要看这一步。
 
 **卸载**：删除 `Mods\ClimberCheckpoint.dll` 即可；要彻底恢复原版，再删除游戏根目录下的 `MelonLoader`、`Mods`、`UserData`、`UserLibs`、`winhttp.dll`、`doorstop_config.ini`。
 
@@ -67,7 +67,7 @@ A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode
 
 - **Checkpoint**: press F5 to save your current position as a checkpoint; press again to overwrite (single slot). Automatically teleports you back after falling.
 - **Fly mode**: F4 toggles flying. WASD moves relative to the camera, Space goes up, Ctrl / C goes down, Shift speeds up (12 / 30 m/s). You can fly through walls.
-- **Teammate panel**: F6 opens / closes an IMGUI panel. Nothing is shown on screen by default (stream-safe).
+- **Teammate panel**: F6 opens / closes an IMGUI panel. The panel is centered on screen so it does not cover the top HUD (such as the timer), and it lists every keybind right inside the panel. Nothing is shown on screen by default (stream-safe).
   - **Pull teammate to me**: host only.
   - **Teleport me to teammate**: available to everyone.
   - Bottom buttons: fly toggle, save / overwrite checkpoint, teleport to checkpoint, auto-return toggle.
@@ -85,11 +85,11 @@ A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode
 
 ### Installation (all-in-one package, extract and play)
 
-1. Download `ClimberAnimals_Checkpoint_Package_v1.0.0.zip` from Releases. It already includes a slimmed MelonLoader, so no separate prerequisite is needed.
+1. Download `ClimberAnimals_Checkpoint_Package_v1.0.1.zip` from Releases. It already includes a slimmed MelonLoader, so no separate prerequisite is needed.
 2. Extract it into the game root folder (where `Climber Animals Together.exe` is located). After extracting, the root should contain `winhttp.dll`, the `MelonLoader` folder, and the `Mods` folder (with `ClimberCheckpoint.dll` inside).
 3. Launch the game.
 
-**DLL only (advanced)**: if you already installed MelonLoader 0.7.5 (x64) yourself, you can download `ClimberCheckpoint_v1.0.0.zip` from Releases and put `ClimberCheckpoint.dll` into the `Mods` folder, then restart the game. Package users can ignore this step.
+**DLL only (advanced)**: if you already installed MelonLoader 0.7.5 (x64) yourself, you can download `ClimberCheckpoint_v1.0.1.zip` from Releases and put `ClimberCheckpoint.dll` into the `Mods` folder, then restart the game. Package users can ignore this step.
 
 **Uninstall**: delete `Mods\ClimberCheckpoint.dll`. To fully restore vanilla, also delete `MelonLoader`, `Mods`, `UserData`, `UserLibs`, `winhttp.dll`, and `doorstop_config.ini` from the game root folder.
 
