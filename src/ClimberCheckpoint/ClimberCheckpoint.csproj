@@ -3,6 +3,7 @@
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <AssemblyName>ClimberCheckpoint</AssemblyName>
+    <Version>1.0.1</Version>
     <RootNamespace>ClimberCheckpoint</RootNamespace>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
