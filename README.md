@@ -1,7 +1,7 @@
 # 攀爬动物联机助手（Climber Animals Checkpoint）
 
-> ⚠️ **使用前必须先安装前置 MelonLoader 0.7.5（x64）**，否则 Mod 不会生效。  
-> **Prerequisite: install MelonLoader 0.7.5 (x64) first, or the mod will not work.**
+> ✅ **推荐直接下载 Releases 里的整合包 `ClimberAnimals_Checkpoint_Package_v1.0.0.zip`**：已内置精简版 MelonLoader，解压到游戏根目录即可，不需要另外安装任何前置。  
+> **Recommended: download the all-in-one package `ClimberAnimals_Checkpoint_Package_v1.0.0.zip` from Releases.** It already includes a slimmed MelonLoader — just extract it to the game root, no separate prerequisite needed.
 
 给《Climber Animals: Together》做的 MelonLoader 插件：**单存档点 + 飞天 + 队友传送面板**。  
 A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode, and a teammate teleport panel**.
@@ -33,14 +33,13 @@ A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode
 | F8 | 开 / 关自动回送（默认开） |
 | F9 | 把玩家层级输出到日志，排查用 |
 
-### 下载与安装
+### 下载与安装（整合包，解压即用）
 
-1. **先安装前置 [MelonLoader 0.7.5 (x64)](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5)**：在该页面下载 `MelonLoader.x64.zip`（不要下 x86 或 Installer 版），解压到游戏根目录（`Climber Animals Together.exe` 所在目录），先启动一次游戏让它生成文件。
-2. 下载本仓库 Releases 中的 `ClimberCheckpoint.dll`，放进游戏根目录的 `Mods` 文件夹。
-3. 重新启动游戏。
+1. 下载 Release 中的 `ClimberAnimals_Checkpoint_Package_v1.0.0.zip`（已内置精简版 MelonLoader，不需要另外安装前置）。
+2. 解压到游戏根目录（`Climber Animals Together.exe` 所在文件夹），解压后根目录应能看到 `winhttp.dll`、`MelonLoader` 文件夹和 `Mods` 文件夹（内含 `ClimberCheckpoint.dll`）。
+3. 启动游戏即可。
 
-> 本模组不包含 MelonLoader 本体，也不包含任何游戏文件。  
-> 想“解压即用”可以直接下载 Release 里的整合包（已带精简版 MelonLoader）。
+**仅下载 DLL（高级用法）**：如果你已经自己装好了 MelonLoader 0.7.5（x64），可以只下载 Release 中的 `ClimberCheckpoint_v1.0.0.zip`，把里面的 `ClimberCheckpoint.dll` 放进游戏根目录的 `Mods` 文件夹后重启游戏。整合包用户不需要看这一步。
 
 **卸载**：删除 `Mods\ClimberCheckpoint.dll` 即可；要彻底恢复原版，再删除游戏根目录下的 `MelonLoader`、`Mods`、`UserData`、`UserLibs`、`winhttp.dll`、`doorstop_config.ini`。
 
@@ -84,14 +83,13 @@ A MelonLoader mod for *Climber Animals: Together*: **single checkpoint, fly mode
 | F8 | Toggle auto-return (on by default) |
 | F9 | Dump player hierarchy to log for debugging |
 
-### Installation
+### Installation (all-in-one package, extract and play)
 
-1. **Install the prerequisite [MelonLoader 0.7.5 (x64)](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.5)**: on that page download `MelonLoader.x64.zip` (not x86 or the Installer) and extract it into the game root folder (where `Climber Animals Together.exe` is located). Launch the game once so MelonLoader can generate its files.
-2. Download `ClimberCheckpoint.dll` from the Releases page and put it into the `Mods` folder in the game root.
-3. Restart the game.
+1. Download `ClimberAnimals_Checkpoint_Package_v1.0.0.zip` from Releases. It already includes a slimmed MelonLoader, so no separate prerequisite is needed.
+2. Extract it into the game root folder (where `Climber Animals Together.exe` is located). After extracting, the root should contain `winhttp.dll`, the `MelonLoader` folder, and the `Mods` folder (with `ClimberCheckpoint.dll` inside).
+3. Launch the game.
 
-> This package does not include MelonLoader or any game files.  
-> For an all-in-one package, download the full package from Releases (it includes a slimmed MelonLoader).
+**DLL only (advanced)**: if you already installed MelonLoader 0.7.5 (x64) yourself, you can download `ClimberCheckpoint_v1.0.0.zip` from Releases and put `ClimberCheckpoint.dll` into the `Mods` folder, then restart the game. Package users can ignore this step.
 
 **Uninstall**: delete `Mods\ClimberCheckpoint.dll`. To fully restore vanilla, also delete `MelonLoader`, `Mods`, `UserData`, `UserLibs`, `winhttp.dll`, and `doorstop_config.ini` from the game root folder.
 
